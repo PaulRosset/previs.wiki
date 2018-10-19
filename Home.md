@@ -9,4 +9,4 @@ Welcome to the Previs wiki!
 </h1>
 
 This Wiki will be updated with the progression of the project.  
-Right now some docs and explained choices are present.
+Right now some docs and explained choices are present [here](https://github.com/PaulRosset/previs/wiki/Previs-Cheat-Sheet).
